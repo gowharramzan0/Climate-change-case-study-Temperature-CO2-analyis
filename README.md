@@ -2,7 +2,7 @@
 
 How much has the world warmed since 1961, where has it warmed fastest, and is CO₂ per person linked to faster warming?
 
-**Live dashboards:** [Tableau Public](ADD-YOUR-LINK-HERE)
+**Live dashboards:** [Tableau Public]([ADD-YOUR-LINK-HERE](https://public.tableau.com/app/profile/gowhar.naik/viz/ClimateChangeTemperatureandCOAnalysis/Dashboard1))
 
 ## Key findings
 - The world is about **1.2 °C warmer than in 1961**: temperature change rose from +0.16 °C to +1.38 °C (vs the 1951–1980 average).
@@ -25,7 +25,7 @@ Raw files are not included; download them from the sources above.
 
 ## Repository
 ```
-sql/    01_setup.sql  02_analysis.sql  03_export.sql
+PostgresSQL Queries 
 ```
 
 ## Limitations
